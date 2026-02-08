@@ -1,0 +1,7 @@
+{
+  "name": "COROAI EXPERIENCE IMAGINE 3.4",
+  "description": "A NEW PRODUCT FORM COROAI APP",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
